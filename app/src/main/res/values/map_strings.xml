@@ -1,0 +1,5 @@
+<resources>
+    <string name="osm_credit">© OpenStreetMap contributors</string>
+    <string name="demo_areas">Учебные границы</string>
+    <string name="tap_area">Нажмите на участок или его номер, чтобы открыть карточку.</string>
+</resources>

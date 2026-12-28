@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Основной фон -->
+    <color name="background">#F5F1E7</color>
+
+    <!-- Тёмно-зелёный -->
+    <color name="forest">#344D3C</color>
+
+    <!-- Светло-зелёный -->
+    <color name="light_green">#E1E8D9</color>
+
+    <!-- Бежевый -->
+    <color name="beige">#EEE2D0</color>
+
+    <!-- Цвет карточек -->
+    <color name="card">#FFFCF6</color>
+
+    <!-- Основной текст -->
+    <color name="text_main">#29291F</color>
+
+    <!-- Второстепенный текст -->
+    <color name="text_secondary">#6D7066</color>
+
+    <!-- Границы -->
+    <color name="border">#D9D6C9</color>
+
+    <!-- Река -->
+    <color name="river">#CEDFDA</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#FF000000</color>
+
+</resources>

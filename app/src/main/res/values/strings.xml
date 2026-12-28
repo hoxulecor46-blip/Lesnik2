@@ -1,0 +1,35 @@
+<resources>
+
+    <string name="app_name">Лесник</string>
+
+    <string name="region_name">Тверская область</string>
+    <string name="all">Все</string>
+    <string name="season_open">Сезон открыт</string>
+    <string name="season_closed">Сезон закрыт</string>
+    <string name="near">Рядом</string>
+
+    <string name="area_number">Угодье №%1$d</string>
+    <string name="open_area">Открыть угодье →</string>
+    <string name="area_size">Площадь: %1$d га</string>
+    <string name="distance">%1$d км</string>
+
+    <string name="animals">Водящаяся дичь</string>
+    <string name="animal_count">Видов: %1$d</string>
+
+    <string name="contacts">Контакты хозяйства</string>
+    <string name="back">Назад</string>
+    <string name="close">Закрыть</string>
+
+    <string name="loading">Загрузка данных…</string>
+    <string name="error">Ошибка загрузки данных</string>
+    <string name="retry">Повторить</string>
+    <string name="empty">Нет доступных данных</string>
+
+    <string name="marker">№%1$d</string>
+    <string name="zoom_in">+</string>
+    <string name="zoom_out">−</string>
+    <string name="map_hint">Нажмите на номер угодья</string>
+    <string name="demo">Учебные данные. Границы и сроки условные.</string>
+    <string name="areas_title">Охотничьи угодья</string>
+    <string name="areas_count">Найдено: %1$d</string>
+</resources>
